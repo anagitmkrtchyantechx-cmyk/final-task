@@ -1,0 +1,88 @@
+.promo-strip {
+  background: #f9f9f9;
+  padding: 36px 20px;
+  margin: 40px 0;
+}
+
+.promo-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 40px;
+  flex-wrap: nowrap;
+}
+
+/* LEFT BLOCK */
+.promo-left {
+  flex: 0 0 360px;
+  text-align: left;
+  width: 546;
+  height: 171;
+  top: 1651px;
+  left: 99px;
+  opacity: 1;
+}
+.promo-left h3 {
+  margin: 0 0 8px;
+  font-size: 32px;
+  font-weight: bold;
+  color: #222; 
+}
+
+.promo-left h3 .plus {
+  color: #b2d235; 
+}
+
+.promo-left p {
+  font-family: Montserrat;
+font-weight: 400;
+font-size: 18px;
+line-height: 100%;
+letter-spacing: 0px;
+font-family: "Montserrat", sans-serif;
+font-weight: 400;
+font-size: 18px;
+line-height: 100%;
+letter-spacing: 0px;
+width: 546;
+height: 44;
+top: 55px;
+opacity: 0.5;
+}
+.btn.btn-green {
+  background: #b2d235;
+  color: #fff;
+  border: none;
+  padding: 9px 18px;
+  border-radius: 22px;
+  cursor: pointer;
+}
+
+.promo-right {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); 
+  gap: 24px 40px; 
+  flex: 1;
+  justify-items: center;
+  align-items: start;
+}
+
+.promo-item {
+  display: flex;
+  flex-direction: column; 
+  align-items: center;
+  text-decoration: none;
+  font-size: 14px;
+  gap: 8px;
+  transition: transform .12s;
+}
+.promo-item img {
+  width: 42px;
+  height: 42px;
+  display: block;
+}
+.promo-item:hover {
+  transform: translateY(-2px);
+}

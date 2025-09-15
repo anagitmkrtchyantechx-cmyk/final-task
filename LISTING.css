@@ -1,0 +1,56 @@
+.listing-section {
+  background-color: white;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.listing-title {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 30px;
+}
+
+.listing-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+
+.left-large-image {
+  flex: 1;
+}
+
+.left-large-image img {
+  width: 500px;
+  height: 510px;        /* matches total height of 2 smalls (250+250+gap) */
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+
+.right-small-images {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex: 1.5;
+}
+
+.small-row {
+  display: flex;
+  gap: 10px;
+  width: 258;
+  height: 250;
+  left: 532px;
+  opacity: 1;
+}
+
+.small-row img {
+  width: 258px;
+  height: 250px;        /* each small image fixed */
+  object-fit: cover;
+  border-radius: 10px;
+}
