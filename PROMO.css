@@ -1,5 +1,5 @@
 .promo-strip {
-  background: #f9f9f9;
+  background: #ffffff;
   padding: 36px 20px;
   margin: 40px 0;
 }
@@ -77,6 +77,15 @@ opacity: 0.5;
   font-size: 14px;
   gap: 8px;
   transition: transform .12s;
+  font-family: Montserrat;
+font-weight: 500;
+font-size: 18px;
+line-height: 100%;
+letter-spacing: 0px;
+width: 162;
+height: 22;
+opacity: 1;
+
 }
 .promo-item img {
   width: 42px;
