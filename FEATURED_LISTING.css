@@ -1,0 +1,235 @@
+/* ========= FEATURED LISTINGS ========= */
+.featured-listings {
+  text-align: center;
+  padding-left: 122px;
+  margin-top: 32px;  
+  padding-right: 121px;
+  justify-content: center;
+  max-height: 510px;
+}
+
+.section-title {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 28px;
+  padding-bottom: 30px;
+}
+
+.cards-grid {
+  display: flex;
+  justify-content: center;
+  padding-bottom: 32px;
+  gap: 32px;
+}
+
+.card {
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  overflow: hidden;
+  display: flex;
+  width: 378px;
+  height: 332px;
+  top: 71px;
+  opacity: 1;
+  flex-direction: column;
+}
+
+.card-image {
+  position: relative; 
+}
+
+.overlay-image {
+  width: 20%;
+  height: 20%;
+  position: absolute;
+  bottom: 12px; /* distance from bottom edge */
+  right: 12px;  /* distance from right edge */
+  opacity: 1;
+}
+
+.card-image img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: #ff6b6b;
+  font-size: 12px;
+  font-weight: bold;
+  padding: 4px 8px;
+  border-radius: 6px;
+}
+
+.badge.rent { background: #38d9a9; }
+.badge.sale { background: #4dabf7; }
+.badge.new { background: #ff922b; }
+
+.card-body {
+  padding: 16px;
+  text-align: left;
+  gap: 3px;
+}
+
+.card-title {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0px;
+  padding-bottom: 3px;
+}
+
+.overlay-image img{
+    position: absolute;
+    right: 2px;                   /* distance from right */
+    width: 40px;                   /* overlay size - change as needed */
+    height: 40px;
+    margin-left: 323px;
+    margin-bottom: 163px;
+    border-radius: 50%;            /* makes it circular */
+}
+
+.card-title-distance {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;   
+  margin-bottom: 3px; /* gap between title+distance and location */
+}
+
+.card-location {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 400px;
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 0px;
+  opacity: 50.5%;
+  margin: 0 0 13px 0; /* gap below location before icons */
+}
+
+.card-features {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 20px;
+  list-style: none;
+  padding: 0;
+  margin: 0; /* reset since spacing handled above */
+}
+
+
+.card-distance {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 14px;
+  color: #555;
+  margin: 0;
+  opacity: 50.5%;
+}
+
+
+
+.card-features li {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  color: #333;
+}
+
+.card-features img {
+  width: 18px;
+  height: 18px;
+}
+
+.card-footer {
+  margin-top: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.card-price {
+  font-weight: bold;
+  font-size: 16px;
+  color: #000;
+}
+
+.card-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.btn-icon {
+  width: 30px;                     
+  height: 30px;   
+  background-color: #f4f4f4;                    
+  color: #f4f4f4;                    
+  border: none;
+  cursor: pointer;
+  border-radius: 50%;              
+  display: flex;                   
+  align-items: center;
+  justify-content: center;
+}
+.btn-icon img{
+  color: #000;
+}
+.btn-icon2:hover {
+  background: rgba(178, 210, 53, 1);
+}
+.btn-icon:hover {
+  background: rgba(178, 210, 53, 1);
+}
+
+.btn-icon2 {
+  width: 30px;
+  height: 30px;
+  background: rgba(178, 210, 53, 1);
+  border: none;
+  cursor: pointer;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative; 
+}
+
+.mouse {
+  position: absolute;
+  top: 20px;   
+  right: 8px; 
+  width: 17px;
+  height: 23px;
+  pointer-events: none;
+}
+
+.featured-listings .location-distance {
+  width: 7.5px;
+  height: 10px;
+  top: 3px;
+  opacity: 1;
+}
+
+.featured-listings .progress-wrapper {
+ justify-content: center;
+  display: flex;
+  padding-bottom: 43px;
+}
+
+.featured-listings .progress-container {
+  display: flex;
+  gap: 10px;
+}
+
+.featured-listings .progress-step {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: #d3d3d3; /* gray inactive */
+}
+
+.featured-listings .progress-step.active {
+  background: #fff;
+  border: 1px solid #b2d235; /* green outline */
+}

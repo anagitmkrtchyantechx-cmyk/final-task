@@ -1,0 +1,110 @@
+/* ========= BASIC RESET ========= */
+* { 
+  box-sizing: border-box; 
+  margin: 0; padding: 0; }
+html,body { 
+  height: 100%;}
+body {
+  font-family: "Inter", "Segoe UI", Roboto, Arial, sans-serif;
+  color: #222;
+  background: #ffffff;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.4;
+}
+
+.container {
+  width: 1440px;            
+  max-width: calc(100% - 50px);
+  margin: 0 auto;
+}
+
+.container-section .container { 
+  padding-top: 32px;
+  padding-bottom: 32px;
+ }
+
+/* ========= HEADER ========= */
+.site-header {
+  background: #111219; /* dark background */
+  color: #fff;
+  height: 80px;
+  border-bottom: 4px solid rgba(255,255,255,0.03);
+}
+
+.header {
+    justify-content: space-between;
+    display: flex;
+    align-items: center;
+    height: 100%;
+    padding: 0 32px;
+}
+.brand{
+  display: flex;
+  align-items: center;
+  gap:10px;
+}
+/* Brand / Logo */
+.brand .logo-img {
+  width: 120px;
+  height: 60px;
+  object-fit: contain;
+}
+
+/* Navigation */
+.main-nav {
+  display: flex;
+  flex: 1;
+  justify-content: center;
+}
+
+.main-nav a {
+  color: rgba(255,255,255,0.9);
+  text-decoration: none;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  font-size: 14px;
+  padding: 4px 6px;
+  transition: color 0.3s ease;
+}
+
+.main-nav a:hover {
+  color: #B2D235;
+}
+
+/* Auth buttons */
+.auth {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.btn {
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 8px 16px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.btn-outline {
+  background: transparent;
+  color: #fff;
+  border: 1px solid rgba(255,255,255,0.14);
+}
+
+.btn-outline:hover {
+  background: rgba(255,255,255,0.1);
+}
+
+.btn-primary {
+  background: #B2D235;
+  color: #fff;
+  border: none;
+}
+
+.btn-primary:hover {
+  background: #a4c92d;
+}

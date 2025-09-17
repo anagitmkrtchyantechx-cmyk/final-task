@@ -1,0 +1,92 @@
+.promo-strip {
+  background: #ffffff;
+  padding-top: 58px;
+  display:flex;
+  justify-content: center;
+  max-width: 1441px;
+  width:100%
+}
+
+.promo-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: flex-start;
+  gap:147px;
+}
+
+/* LEFT BLOCK */
+.promo-left {
+  display:flex;
+  flex-direction: column;
+  max-width: 520px;
+  width: 100%;
+}
+.promo-left h3 {
+  margin: 0 0 8px;
+  padding-bottom: 16px;
+  font-size: 32px;
+  font-weight: bold;
+  color: #222; 
+}
+
+.promo-left h3 .plus {
+  color: #b2d235; 
+}
+
+.promo-left p {
+  margin-top: 16px;   /* instead of padding-bottom */
+  font-family: "Montserrat", sans-serif;
+  font-size: 18px;       /* let it adjust naturally */
+  opacity: 0.5;
+  padding-bottom: 20px;
+}
+
+.btn.btn-green {
+  background: #b2d235;
+  color: #fff;
+  border: none;
+  width: 117px;
+  font-weight: 600;
+  line-height: 100%;
+  height: 40px;
+  padding: 9px 18px;
+  border-radius: 20px;
+  letter-spacing: 0;
+  cursor: pointer;
+}
+
+.promo-right {
+  display: flex;
+  flex-direction: column;
+  gap:20px;
+  align-items: center;
+}
+
+.first-line{
+  display: flex;
+  gap: clamp(20px, 5vw, 82px);
+}
+.second-line{
+  display: flex;
+  gap: clamp(20px, 5vw, 28px);
+}
+
+.promo-item {
+  display: flex;
+  flex-direction: column; 
+  font-family: "Montserrat", sans-serif;
+  align-items: center;
+  text-decoration: none;
+  font-size: 14px;
+  gap: 8px;
+
+}
+.promo-item img {
+  width: 42px;
+  height: 42px;
+  display: block;
+}
+.promo-item:hover {
+  transform: translateY(-2px);
+}
