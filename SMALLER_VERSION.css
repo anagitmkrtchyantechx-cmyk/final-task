@@ -1,0 +1,104 @@
+/* =======================
+   MOBILE VERSION (≤ 768px)
+   ======================= */
+@media (max-width: 768px) {
+
+  /* Header */
+  .main-nav, 
+  .auth {
+    display: none; /* hide navigation & buttons */
+  }
+  .menu-btn {
+    display: block;
+    font-size: 24px;
+    background: none;
+    border: none;
+  }
+
+  /* Hero */
+  .hero-inner {
+    flex-direction: column;
+    text-align: center;
+  }
+  .hero-left {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+  .hero-right {
+    width: 100%;
+  }
+  .hero-illustration {
+    max-width: 90%;
+  }
+
+ .cards-grid .card:nth-child(2),
+ .cards-grid .card:nth-child(3){
+    display: none;
+  }
+
+.events-grid .event-card:nth-child(2),
+.events-grid .event-card:nth-child(3),
+.events-grid .event-card:nth-child(n+4) {
+  display: none; 
+}
+
+  .promo-inner {
+    display:  flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: center;
+    gap: 20px;
+    padding: 20px 15px;
+  }
+
+  .promo-left {
+    display: flex;
+    margin-bottom: 10px; /* reduce space between text and icons */
+    align-items: flex-start;
+  }
+
+  .promo-left h2 {
+    margin-bottom: 8px; /* title to text spacing */
+  }
+
+  .promo-left p {
+    margin-bottom: 12px; /* text to button spacing */
+  }
+
+  .promo-right {
+    gap:  20px; /* row gap smaller, column gap wider */
+    width: 100%;
+    display:  flex;
+    flex-direction: column;
+    justify-items: center;
+  }
+
+  .promo-right .promo-item {
+    margin: 0; /* reset extra margins on items */
+  }
+  /* Explore Listings */
+  .listing-container {
+    flex-direction: column;
+  }
+  .left-large-image,
+  .right-small-images {
+    width: 100%;
+  }
+  .right-small-images {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+
+  /* Footer */
+  .footer-main {
+    flex-direction: column;
+    text-align: center;
+  }
+  .newsletter-box {
+    flex-direction: column;
+  }
+  .newsletter-box input {
+    margin-bottom: 10px;
+  }
+}

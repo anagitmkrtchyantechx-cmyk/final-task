@@ -1,21 +1,22 @@
 /* ========= FEATURED LISTINGS ========= */
 .featured-listings {
   text-align: center;
-  padding: 50px 20px;
-  margin: 122px auto;  
-  max-width:1441px;
-  max-height: 601px;
+  padding-left: 122px;
+  margin-top: 32px;  
+  padding-right: 121px;
+  justify-content: center;
+  max-height: 510px;
 }
 
 .section-title {
   font-family: 'Montserrat', sans-serif;
   font-size: 28px;
-  margin-bottom: 30px;
+  padding-bottom: 30px;
 }
 
 .cards-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  display: flex;
+  padding-bottom: 32px;
   gap: 32px;
 }
 
@@ -24,10 +25,10 @@
   box-shadow: 0 4px 12px rgba(0,0,0,0.08);
   overflow: hidden;
   display: flex;
-  width: 378;
-height: 332;
-top: 71px;
-opacity: 1;
+  width: 378px;
+  height: 332px;
+  top: 71px;
+  opacity: 1;
   flex-direction: column;
 }
 
@@ -68,6 +69,7 @@ opacity: 1;
 .card-body {
   padding: 16px;
   text-align: left;
+  gap: 3px;
 }
 
 .card-title {
@@ -76,7 +78,7 @@ opacity: 1;
   font-size: 18px;
   line-height: 100%;
   letter-spacing: 0px;
-  margin: 0;
+  padding-bottom: 3px;
 }
 
 .overlay-image img{
@@ -98,7 +100,7 @@ opacity: 1;
 
 .card-location {
   font-family: 'Montserrat', sans-serif;
-  font-weight: 400;
+  font-weight: 400px;
   font-size: 14px;
   line-height: 100%;
   letter-spacing: 0px;
@@ -160,7 +162,7 @@ opacity: 1;
 .btn-icon {
   width: 30px;                     
   height: 30px;   
-  background: none;                 
+  background-color: #f4f4f4;                    
   color: #f4f4f4;                    
   border: none;
   cursor: pointer;
@@ -169,7 +171,9 @@ opacity: 1;
   align-items: center;
   justify-content: center;
 }
-
+.btn-icon img{
+  color: #000;
+}
 .btn-icon2:hover {
   background: rgba(178, 210, 53, 1);
 }
@@ -208,8 +212,8 @@ opacity: 1;
 
 .featured-listings .progress-wrapper {
  justify-content: center;
-  margin-top: 32px;
   display: flex;
+  padding-bottom: 43px;
 }
 
 .featured-listings .progress-container {
@@ -226,5 +230,5 @@ opacity: 1;
 
 .featured-listings .progress-step.active {
   background: #fff;
-  border: 3px solid #b2d235; /* green outline */
+  border: 1px solid #b2d235; /* green outline */
 }
