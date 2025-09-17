@@ -19,6 +19,9 @@
   grid-template-columns: 2fr 1fr 1fr 1fr;
   grid-template-rows: 250px 250px;
   gap: 10px;
+  margin-left: 180px;
+  margin-right: 180px;
+  margin-bottom: 50px;
 }
 
 
